@@ -1,0 +1,17 @@
+# Local datasets, model outputs, caches, and credentials
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/datasets/
+/experiments/
+/results/
+/tb_logger/
+*.pth
+*.pt
+*.ckpt
+*.state
+.env
+.env.*
+*.pem
+*.key
+.ms_upload_cache
